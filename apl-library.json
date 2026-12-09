@@ -1,20 +1,20 @@
 {
-  "name": "pysciqlop_cache",
-  "package": "pysciqlop-cache",
-  "version": "1.0.0",
-  "title": "مكتبة pysciqlop_cache — مكتبة pysciqlop_cache للغة APL للغة APL",
-  "description": "مكتبة pysciqlop_cache للغة APL. كلمات عربية للغة APL تلف حزمة pysciqlop_cache.",
-  "entry": "pysciqlop_cache_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pysciqlop-cache"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pysciqlop_cache"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pysciqlop_cache"
+ "name": "pysciqlop_cache",
+ "package": "pysciqlop-cache",
+ "version": "1.0.0",
+ "title": "مكتبة pysciqlop_cache للغة APL",
+ "description": "مكتبة pysciqlop_cache للغة APL. كلمات عربية للغة APL تلف حزمة pysciqlop_cache.",
+ "entry": "pysciqlop_cache_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pysciqlop-cache"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pysciqlop_cache"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pysciqlop_cache"
 }
