@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة pysciqlop_cache للغة APL
 
 مكتبة pysciqlop_cache للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pysciqlop_cache`.
